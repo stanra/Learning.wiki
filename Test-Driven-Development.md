@@ -1,0 +1,1 @@
+![TDD Lifecycle](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/TDD_Global_Lifecycle.png/800px-TDD_Global_Lifecycle.png)
