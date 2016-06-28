@@ -89,10 +89,11 @@ http://pytest.org/latest/
 
 ## PyCharm IDE
 
-Video explaining testing in PyCharm (by PyCharm) on [Youtube](https://www.youtube.com/watch?v=-VzJvNLooj4&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP&index=8)
+Video explaining testing in PyCharm (by PyCharm) on [Youtube](https://www.youtube.com/watch?v=-VzJvNLooj4&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP&index=8). This is a more [in-depth](https://www.youtube.com/watch?v=nmBbR97Vsv8&index=10&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP) one.
 
 https://www.jetbrains.com/help/pycharm/2016.1/testing.html
 
+https://www.youtube.com/watch?v=nmBbR97Vsv8&index=10&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP
 
 # Sources 
 <https://docs.python.org/3.5/library/unittest.html> : Official guide
