@@ -1,16 +1,73 @@
 
 # The 'official' `unittest` library
 
-<https://docs.python.org/3.5/library/unittest.html>
+*[Official Tutorial](https://docs.python.org/3.5/library/unittest.html)*
+(`unittest` framework was inspired by `JUnit`)
 
-`unittest` framework was inspired by `JUnit`
+A *testcase* is created by subclassing `unittest.TestCase`. 
+Individual tests are defined with methods whose names start with the letters test. This naming convention informs the test runner about which methods represent tests.
+
+Shouldn't use the `assert` keyword : it raises an error and stop execution of tests if any test fails. Instead, use the `TestCase` methods `assertEqual()`, `assertTrue()`, `assertFalse()` or `assertRaises()` (ex. `self.assertTrue(2==2)`)
+
+To run the all the tests in a module, simply run  `unittest.main()`
+
+## Command Line interface
+
+It is possible to run all tests or a part of them via the command line as follow : 
+```
+python -m unittest test_module1 test_module2
+python -m unittest test_module.TestClass
+python -m unittest test_module.TestClass.test_method
+python -m unittest tests/test_something.py
+```
+
+For more details, see [the official tutorial](https://docs.python.org/3.5/library/unittest.html#command-line-interface)
+
+## Organization
+
+Unit tests should be written as **independant** functions in `TestCase` subclasses. Writing the set up might be very repetitive. 
+
+This is what *fixtures* are used for : grouping tests.
+
+The function `setUp()` is used to factorize this code.
+`tearDown()` will be called after each test method to do the cleaning. It will be called no matter whether the test succeeded, as long as `setUp()` succeded.
 
 
-The base class `TestCase` is used to create new test cases.
+unittest.main() will collect all the modules test cases automatically, but it is also possible to create a *suite* thanks to the `TestSuite` class.
 
+## Skipping tests
+
+It is possible to skip some tests methods or classes based on some condition thanks to the decorator `@unittest.skip()`
+Some tests can also be noted as expected to fail.
+See the [official guide](https://docs.python.org/3.5/library/unittest.html#skipping-tests-and-expected-failures)
+
+## subTest
+
+Using the `TestCase`'s method `subTest()` allows to write many similar tests in a single test method. 
+```
+class NumbersTest(unittest.TestCase):
+
+    def test_even(self):
+        """
+        Test that numbers between 0 and 5 are all even.
+        """
+        for i in range(0, 6):
+            with self.subTest(i=i):
+                self.assertEqual(i % 2, 0)
+```
+It helps simply writing more 'atomic' tests, which in return provide better reports.
+
+## ... and more
+
+See the guide and documentation to see more functions (more assert* for example) and more details. 
+
+There are also many more advanced possibilities. 
 
 # `doctest`
-Doctest is test based on code written in documentation. It'll make the docuentation long and inefficient to have comprehensive testing with doctest. Sometimes tests actually show how to use the functions, so it may serve well this double purpose.
+
+Doctest is used to generate test based on code written in documentation. 
+
+It'll make the documentation long and inefficient to have comprehensive testing with doctest. Sometimes tests actually show how to use the functions, so it may serve well this double purpose.
 
 Main use : make sure that the code and the documentation match each other with short expressive test cases.
 
@@ -32,23 +89,25 @@ http://pytest.org/latest/
 
 ## PyCharm IDE
 
+Videos explaining testing in PyCharm (by PyCharm) on [Youtube](https://www.youtube.com/watch?v=BPC-bGdBSM8&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP)
+
 https://www.jetbrains.com/help/pycharm/2016.1/testing.html
 
 
 # Sources 
-<https://docs.python.org/3.5/library/unittest.html>
+<https://docs.python.org/3.5/library/unittest.html> : Official guide
 
-https://wiki.python.org/moin/PythonTestingToolsTaxonomy  : all libs for unittest, mock test, fuzz test, web test blablabla everything can be done for testing in python is written in there
+<https://wiki.python.org/moin/PythonTestingToolsTaxonomy>  : list all the testing tools available for 
 
+
+--- Still need to read ----
 
 http://learnpythonthehardway.org/book/ex47.html
+
 http://www.diveintopython3.net/unit-testing.html
-
-
-http://www.onlamp.com/pub/a/python/2004/12/02/tdd_pyunit.html
-http://www.onlamp.com/pub/a/python/2005/02/03/tdd_pyunit2.html
-
-http://code.tutsplus.com/tutorials/beginning-test-driven-development-in-python--net-30137
-
 http://www.diveintopython.net/unit_testing/
 
+http://www.onlamp.com/pub/a/python/2004/12/02/tdd_pyunit.html
+and http://www.onlamp.com/pub/a/python/2005/02/03/tdd_pyunit2.html
+
+http://code.tutsplus.com/tutorials/beginning-test-driven-development-in-python--net-30137
