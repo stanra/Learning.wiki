@@ -37,6 +37,8 @@ Don't stack all the logical pathways into a single long test for the method bein
 Ping-Pong Programming: A TDD pair programming technique in which one developer writes the unit test while the other makes the tests pass, and then they switch roles.
 
 
+* unit tests should be fast. We want to run the tests all the time (literally) so slow tests is annoying. Some tests will inevitably be slow, these should be separated, and run regularly (not continuously like the others)
+
 # Additional Reading
 
 https://web.archive.org/web/20150315073817/http://www.xprogramming.com/testfram.htm
