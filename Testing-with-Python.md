@@ -75,13 +75,27 @@ For some simple functions, it might actually be completely enough.
  
 
 
-# The other frameworks
+# Testing Frameworks
+
+As of 06/2016, there are two main library that extend `unittest` : [Nose](https://nose.readthedocs.io/en/latest/
+) and [py.test](http://pytest.org/latest/)
 
 ## Nose
-https://nose.readthedocs.io/en/latest/
+
+Nose was (and is still) a serious testing framework, but is apparently not currently maintained.
+Developers advice to use nose2 or pytest.
 
 ## pytest
-http://pytest.org/latest/
+
+Pytest allows to directly use assert, gives better reports and offers many extensions.
+It also integrates well with pycharm.
+
+## Choice
+*(Note : this choice was valid in June 2016)*
+http://pythontesting.net/podcast/pytest-vs-unittest-vs-nose-pt002/
+
+py.test is more popular right now. With nose not being supported, and nose2 seemingly young, pytest is the natural choice
+
 
 # Mock Testing
 
