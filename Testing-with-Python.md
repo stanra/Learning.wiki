@@ -89,7 +89,7 @@ http://pytest.org/latest/
 
 ## PyCharm IDE
 
-Videos explaining testing in PyCharm (by PyCharm) on [Youtube](https://www.youtube.com/watch?v=BPC-bGdBSM8&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP)
+Video explaining testing in PyCharm (by PyCharm) on [Youtube](https://www.youtube.com/watch?v=-VzJvNLooj4&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP&index=8)
 
 https://www.jetbrains.com/help/pycharm/2016.1/testing.html
 
