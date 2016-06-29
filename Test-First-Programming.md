@@ -1,7 +1,9 @@
-# *Test First Programming* and *Test Driven Development*
+# *Test First Programming* 
 
 The core idea is the you should **write the tests before you write the code**.
 More precisely : Write Specs -> write test to the specs -> write code to pass the tests
+
+The idea of *Test First Programming* is very close to [[*Test Driven Development*|Test Driven Development]]
 
 ## More precise steps
 
