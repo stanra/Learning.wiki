@@ -102,6 +102,12 @@ It is recommanded to test python package in a virtual environment to ensure that
 
 # Mock Testing
 
+https://docs.python.org/3/library/unittest.mock-examples.html
+http://www.drdobbs.com/testing/using-mocks-in-python/240168251
+https://www.toptal.com/python/an-introduction-to-mocking-in-python
+https://blog.fugue.co/2016-02-11-python-mocking-101.html
+https://pypi.python.org/pypi/pytest-mock
+
 # Tools for testing
 
 ## PyCharm IDE
