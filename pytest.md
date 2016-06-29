@@ -63,7 +63,7 @@ pytest will find all the tests defined in python files named  test_*.py or *_tes
 
 The naming conventions are more advanced than just that, so take a look at [them](https://pytest.org/latest/goodpractices.html#test-discovery) ! 
 
-### Misc
+### Other basic functionalities
 
 #### assert that an exception is raised
 
@@ -106,3 +106,23 @@ def test_needsfiles(tmpdir):
 ```
 
 Fixtures are much more advanced than that and some (like directory creation, explained [here](https://pytest.org/latest/builtin.html#builtinfixtures)) are already included, while specific fixtures will need to be written. Read more about that [here](https://pytest.org/latest/fixture.html#fixtures).
+
+### Calling it
+
+Many command line options are available and are introduced in [this beginner guide](https://pytest.org/latest/usage.html)
+
+Most useful ones : 
+* `--pdb` to drop to debugger on failure. Can also drop to the debugger by calling `pytest.set_trace()`
+
+pytest can also be called from Python code with `pytest.main()`. Can pass the command line options as string or as list of strings (and keyword argument plugins=[] to invoke plugins).
+
+ 
+### Integration
+
+The discovery tool will collect tests from files in the current directory or is the `testpath` if defined in the configuration file.
+
+It will read python files that match with *_test.py/test_*.py . Classes need to start with `Test` and functions/methods with `test_`
+
+This can be [customized](https://pytest.org/latest/example/pythoncollection.html)
+
+
