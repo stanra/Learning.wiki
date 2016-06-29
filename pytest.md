@@ -32,3 +32,15 @@ The discovery features from `unittest` is also inculded and improved in `pytest`
 
 Many options from command line. Also integrated with many IDE, including PyCharm.
 
+## Plugins
+
+Among the many plugins available, here are some that might be interesting : 
+
+* jaraco.mongodb-3.18     : Routines and classes supporting MongoDB environments
+* pytest-bdd-2.16.1       : BDD for pytest
+* pytest-cagoule-0.2.0    : Pytest plugin to only run tests affected by changes
+* pytest-codecheckers-0.2 : pytest plugin to add source code sanity checks (pep8 and friends)
+* pytest-coverage-0.0     : Pytest plugin for measuring coverage. Forked from `pytest-cov`.
+* pytest-cpp-0.4          : Use pytest's runner to discover and execute C++ tests
+* pytest-flask-0.10.0	  : A set of py.test fixtures to test Flask applications.	
+* And many many **more**
