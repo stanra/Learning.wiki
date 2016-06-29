@@ -96,6 +96,10 @@ http://pythontesting.net/podcast/pytest-vs-unittest-vs-nose-pt002/
 
 py.test is more popular right now. With nose not being supported, and nose2 seemingly young, pytest is the natural choice
 
+# environment testing
+
+It is recommanded to test python package in a virtual environment to ensure that the dependencies are indeed sufficient, and that the package is independant from your personal configuration.
+[tox](https://testrun.org/tox/latest/) is a great tool for that
 
 # Mock Testing
 
