@@ -106,11 +106,20 @@ It is recommanded to test python package in a virtual environment to ensure that
 
 ## PyCharm IDE
 
-Video explaining testing in PyCharm (by PyCharm) on [Youtube](https://www.youtube.com/watch?v=-VzJvNLooj4&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP&index=8). This is a more [in-depth](https://www.youtube.com/watch?v=nmBbR97Vsv8&index=10&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP) one.
+Video explaining testing in PyCharm (by PyCharm) on [Youtube](https://www.youtube.com/watch?v=-VzJvNLooj4&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP&index=8). This is a more [in-depth one](https://www.youtube.com/watch?v=nmBbR97Vsv8&index=10&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP).
 
-https://www.jetbrains.com/help/pycharm/2016.1/testing.html
+There is a [simple guide](https://www.jetbrains.com/help/pycharm/2016.1/testing.html) on the offial website.
 
-https://www.youtube.com/watch?v=nmBbR97Vsv8&index=10&list=PLQ176FUIyIUZ1mwB-uImQE-gmkwzjNLjP
+Creating test is as simple as right click on a class/function->GoTo->test or Ctrl+Shift+T.
+It will give a list of tests or suggest to create one.
+
+It is possible to chose the default testing framework in the settings, and chose py.test.
+However, when creating a test case from the contextual menu, the test will always be created on unittest bases. That's a shame.
+
+Once all the tests have been selected, it is possible to run them (with the chose framework)
+
+It will open a window with lots of options about the tests, such a re-running failed test, test coverage (?), etc...
+
 
 # Sources 
 <https://docs.python.org/3.5/library/unittest.html> : Official guide
