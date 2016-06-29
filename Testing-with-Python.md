@@ -33,7 +33,7 @@ The function `setUp()` is used to factorize this code.
 `tearDown()` will be called after each test method to do the cleaning. It will be called no matter whether the test succeeded, as long as `setUp()` succeded.
 
 
-unittest.main() will collect all the modules test cases automatically, but it is also possible to create a *suite* thanks to the `TestSuite` class.
+unittest.main() will collect all the modules test cases automatically (this feature is called `discovery` and it is more than just that), but it is also possible to create a *suite* thanks to the `TestSuite` class.
 
 ## Skipping tests
 
@@ -126,3 +126,5 @@ http://www.onlamp.com/pub/a/python/2004/12/02/tdd_pyunit.html
 and http://www.onlamp.com/pub/a/python/2005/02/03/tdd_pyunit2.html
 
 http://code.tutsplus.com/tutorials/beginning-test-driven-development-in-python--net-30137
+
+http://pythontesting.net/start-here/
