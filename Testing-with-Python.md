@@ -92,7 +92,6 @@ It also integrates well with pycharm.
 
 ## Choice
 *(Note : this choice was valid in June 2016)*
-http://pythontesting.net/podcast/pytest-vs-unittest-vs-nose-pt002/
 
 py.test is more popular right now. With nose not being supported, and nose2 seemingly young, pytest is the natural choice
 
