@@ -24,7 +24,7 @@ def foo(*a, **kw):
 foo = decorate(foo)
 
 Python has syntactic sugar to call decorators in-line, just prefix the decorator with an @ and put it above the def:
-
+```
 def decorate(func):
     def decorated(*a, **kw):
         # Do something right before every call to func
@@ -35,6 +35,8 @@ def decorate(func):
 @decorate
 def foo(*a, **kw):
     # do something
+```
+
 When creating decorators in Python, remember to use functools.wraps to preserve the function name. (ie the wrapping function should be @wrap to avoid changing name and doc of the functions
 
 Class decorators are similar; they take a class and return a modified class.
